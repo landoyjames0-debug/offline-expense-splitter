@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "offline-expense-splitter",
+    "slug": "offline-expense-splitter",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "scheme": "offline-expense-splitter",
+    "plugins": ["expo-router"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "edgeToEdgeEnabled": true
+    }
+  }
+}
